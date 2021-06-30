@@ -37,3 +37,7 @@ chmod +x mac/mp4edit
 ```
 
 赋予这两命令执行权限
+
+### Q2. 使用Window工具提示 "mergeBin2Mp4" 失败
+
+可能原因：缺失VCRUNTIME140_1.dll文件导致。可以在别人电脑上拷贝或上网下载，可以参考此issue https://github.com/Tencent/vap/issues/56
