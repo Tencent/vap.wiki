@@ -1,6 +1,6 @@
 # FAQ
 
-### Q1. 从服务器上下载的视频无法播放
+### Q1. 从服务器上下载的视频无法播放 Error 0x5 parse config fail
 
 有很多人反馈，从服务器上下载的视频无法播放（或播放内容严重错误）。经过调试，发现是服务器对mp4文件进行了修改（比如压缩），导致vapc节点丢失，播放失败（Android上会有此日志：vapc box head not found 或错误 10005   0x5 parse config fail ）。
 
