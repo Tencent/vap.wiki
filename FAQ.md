@@ -41,3 +41,9 @@ chmod +x mac/mp4edit
 ### Q2. 使用Window工具提示 "mergeBin2Mp4" 失败
 
 可能原因：缺失VCRUNTIME140_1.dll文件导致。可以在别人电脑上拷贝或上网下载，可以参考此issue https://github.com/Tencent/vap/issues/56
+
+### Q3. 提示视频分辨率超过1504
+
+[Warning] Output video width: xxx or height: xxx is over 1504. Some devices will display exception. For example green screen!
+
+最终生成视频分辨率（宽或高）超过1504，不建议超过1504的提示。超过1504可能会出现花屏和绿屏这些问题，这是个经验值，大部分机型上这个值能正常运行。这只是个提醒不影响视频正常生成。
