@@ -47,3 +47,7 @@ chmod +x mac/mp4edit
 [Warning] Output video width: xxx or height: xxx is over 1504. Some devices will display exception. For example green screen!
 
 最终生成视频分辨率（宽或高）超过1504，不建议超过1504的提示。超过1504可能会出现花屏和绿屏这些问题，这是个经验值，大部分机型上这个值能正常运行。这只是个提醒不影响视频正常生成。
+
+### Q4. 导出视频模糊（提高VAP清晰度的方式）
+
+mp4是视频格式，相当于位图。要提升vap的清晰度推荐方式：1）先保证输出的帧图片png是清晰的；2）增加码率(默认2500)到可以接受的清晰度 或 使用crf方式(crf=0 相当于没有压缩)；3）可以选择使用h265编码，相同码率下会更清晰，但兼容性不好，老旧手机不一定能播放。一般来说越清晰以为着素材大小越大，根据自己的需求做选择。
